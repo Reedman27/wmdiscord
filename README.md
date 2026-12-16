@@ -1,5 +1,7 @@
 # WMDiscord
 
+> **If you are reading this on Forgejo, you cannot commit or do anything here, as these repositories are mirrors. Go to [https://github.com/Reedman27/wmdiscord](https://github.com/Reedman27/wmdiscord) instead.**
+
 [![WMDiscord tests](https://github.com/Reedman27/wmdiscord/actions/workflows/wmdiscord.yml/badge.svg?branch=main)](https://github.com/Reedman27/wmdiscord/actions/workflows/wmdiscord.yml)
 [![License: GPL-2.0-only](https://img.shields.io/badge/license-GPL--2.0--only-blue.svg)](LICENSE)
 [![GNUstep](https://img.shields.io/badge/GNUstep-AppKit-555?logo=gnu&logoColor=white)](https://www.gnustep.org/)
